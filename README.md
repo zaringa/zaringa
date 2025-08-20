@@ -1,30 +1,23 @@
 # Привет, меня зовут zaringa! 👋
 
-[![Telegram Badge](https://img.shields.io/badge/-Telegram-0088cc?style=flat&logo=Telegram&logoColor=white)](https://t.me/your_telegram)
-[![Email Badge](https://img.shields.io/badge/-Email-D14836?style=flat&logo=Gmail&logoColor=white)](mailto:your.email@example.com)
-[![LinkedIn Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat&logo=Linkedin&logoColor=white)](https://linkedin.com/in/your-profile)
+[![Telegram Badge](https://img.shields.io/badge/-Telegram-0088cc?style=flat&logo=Telegram&logoColor=white)](https://t.me/edderioc)
 
 ### 👨‍💻 Обо мне
 
-Я начинающий (или уже опытный) Python-разработчик с интересом к машинному обучению и веб-разработке. Стремлюсь к созданию чистого, эффективного и понятного кода. Люблю решать сложные задачи и постоянно учиться новому.
+Я начинающий разработчик Игр, который просто работает для удовольствия.
 
-- 🔭 Сейчас я работаю над: [Название вашего текущего проекта, например, "Telegram-ботом для учета финансов"]
-- 🌱 Сейчас я изучаю: **FastAPI, Docker, алгоритмы и структуры данных**
+- 🔭 Сейчас я работаю над игрой в unity
 - 👯 Ищу возможности для: сотрудничества над интересными open-source проектами
-- 💬 Спросите меня о: Python, Pandas, SQL
-- ⚡ Факт: Обожаю научную фантастику и играю на гитаре
 
 ### 🛠️ Мой стек технологий
 
 **Языки программирования:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
 **Фреймворки и библиотеки:**
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 
 **Инструменты:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
